@@ -1,19 +1,23 @@
-# MST contracts and pinned protocol sources
+# MST & MeshPet Contracts
 
-Public contract workspace for the MST intelligence token, MeshPet NFTs, AMM, and perpetuals research/test integration. The landing website and desktop application are maintained separately.
+MST brings AI tools and onchain services together on GIWA. This repository contains the MST token and MeshPet NFT contract sources, along with the pinned protocol revisions used by the trading and NFT services. The original MeshPet collection uses the contract name `Meshling`.
 
-No new AMM, perpetuals, NFT market, or oracle Solidity engine is authored here. `src/MeshToken.sol` and `src/Meshling.sol` reproduce the existing MeshCode GIWA contracts unchanged. Source hashes and exact upstream commits are in [source-lock.json](source-lock.json).
+[mst.money](https://mst.money/) · [Developer docs](https://doc.mst.money/) · [GIWA networks and contracts](https://doc.mst.money/docs/contracts) · [MeshPet](https://mst.money/pets)
 
-| Component | Adopted source | Version |
-|---|---|---|
-| MST token | [src/MeshToken.sol](src/MeshToken.sol) | Existing Solidity 0.8.24 / OpenZeppelin 5.1.0 |
-| Legacy pet collection | [src/Meshling.sol](src/Meshling.sol) | Existing owner-minted ERC-721 |
-| AMM | [mst-amm-v4-core](https://github.com/meshcode-ai/mst-amm-v4-core) | Uniswap v4.0.0, `e50237c43811bd9b526eff40f26772152a42daba` |
-| AMM periphery | [mst-amm-v4-periphery](https://github.com/meshcode-ai/mst-amm-v4-periphery) | Router dependency pin `a7af5b345b479b05fde9182d7e40913a73b3e18f`; no independent stable tag |
-| AMM Router / Permit2 | [mst-amm-universal-router](https://github.com/meshcode-ai/mst-amm-universal-router) | Git tag 2.2.0, `64027f3372aa235734207c4e05667204f6f927e1` |
-| Perpetuals | [mst-perps](https://github.com/meshcode-ai/mst-perps) | GMX v2.2, `ee721b7e2d1891312dde52964d774144208cd1a0` |
-| NFT settlement | [mst-nft-market](https://github.com/meshcode-ai/mst-nft-market) | Seaport 1.6, `e9c5a9f17cb5ee658ccc9cb1a8eeab02c1f5a4cd` |
-| Public NFT mint | [meshpet-mint](https://github.com/meshcode-ai/meshpet-mint) | SeaDrop seadrop-1.0, `368b005b78cbcf35752983eb257afe3a37387285` |
+## Contract sources
+
+| Contract or service | Version or upstream pin |
+|---|---|
+| [MST token](src/MeshToken.sol) | Original Solidity 0.8.24 / OpenZeppelin 5.1.0 source |
+| [MeshPet legacy collection](src/Meshling.sol) | Original owner-minted ERC-721 |
+| [MeshSwap](https://github.com/meshcode-ai/mst-amm-v4-core) | Uniswap v4.0.0, `e50237c43811bd9b526eff40f26772152a42daba` |
+| [MeshSwap Periphery](https://github.com/meshcode-ai/mst-amm-v4-periphery) | Router dependency pin `a7af5b345b479b05fde9182d7e40913a73b3e18f`. No independent stable tag. |
+| [MeshSwap Router](https://github.com/meshcode-ai/mst-amm-universal-router) | Universal Router 2.2.0, `64027f3372aa235734207c4e05667204f6f927e1` |
+| [Perp DEX](https://github.com/meshcode-ai/mst-perps) | GMX Synthetics v2.2, `ee721b7e2d1891312dde52964d774144208cd1a0` |
+| [NFT Marketplace](https://github.com/meshcode-ai/mst-nft-market) | Seaport 1.6, `e9c5a9f17cb5ee658ccc9cb1a8eeab02c1f5a4cd` |
+| [NFT Mint](https://github.com/meshcode-ai/meshpet-mint) | SeaDrop 1.0, `368b005b78cbcf35752983eb257afe3a37387285` |
+
+The source lock records exact commits and contract source hashes. [Source lock](source-lock.json) · [Third-party notices](THIRD_PARTY_NOTICES.md)
 
 ## Reproduce local validation
 
