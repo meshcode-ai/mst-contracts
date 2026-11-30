@@ -4,6 +4,18 @@ MST brings AI tools and onchain services together on GIWA. This repository conta
 
 [mst.money](https://mst.money/) · [Developer docs](https://doc.mst.money/) · [GIWA networks and contracts](https://doc.mst.money/docs/contracts) · [MeshPet](https://mst.money/pets)
 
+## GIWA Sepolia source verification
+
+The GIWA Sepolia explorer (chain ID 91342) publishes the verified source for these deployments.
+
+| Contract       | Address and source                                                                                                                               | Explorer match |
+| -------------- | ------------------------------------------------------------------------------------------------------------------------------------------------ | -------------- |
+| MST (ERC-20)   | [`0xa6035044721Cc4EF758F587Ab3Adbe4c35fccae4`](https://sepolia-explorer.giwa.io/address/0xa6035044721Cc4EF758F587Ab3Adbe4c35fccae4?tab=contract) | Exact Match    |
+| PetCommerce    | [`0xa881bcf2e23e9f29a9c5f02735771bee210c563d`](https://sepolia-explorer.giwa.io/address/0xa881bcf2e23e9f29a9c5f02735771bee210c563d?tab=contract) | Exact Match    |
+| MstUsageEscrow | [`0x77d2697a40c90a767b6060a61a5baaa119b13f64`](https://sepolia-explorer.giwa.io/address/0x77d2697a40c90a767b6060a61a5baaa119b13f64?tab=contract) | Exact Match    |
+
+[GIWA networks and contracts](https://doc.mst.money/docs/contracts#giwa-contracts)
+
 ## Contract sources
 
 | Contract or service | Version or upstream pin |
